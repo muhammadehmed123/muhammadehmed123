@@ -24,6 +24,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=900&lines=Hi+there%2C+I'm+Muhammad+Ahmed+%F0%9F%91%8B;DevOps+%7C+SRE+%7C+Infrastructure+Engineer;Fintech+%26+eCommerce+DevOps;AI+Agent+Deployment+%7C+Kubernetes+%7C+Cloud+Security" alt="Typing SVG" />
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-Freelance_Work-brightgreen?style=for-the-badge" alt="Open to Freelance"/>
+  <img src="https://img.shields.io/badge/Open_to-Remote_Work-blue?style=for-the-badge" alt="Open to Remote"/>
+</p>
+
 ---
 
 ## 🧑‍💻 About Me
@@ -31,6 +36,8 @@
 I'm a **DevOps / Site Reliability / Infrastructure Engineer** who designs, automates, and secures infrastructure for production systems that can't afford downtime. My work spans **Kubernetes orchestration, Infrastructure as Code, CI/CD pipeline design, observability, and security-hardened delivery**, across both cloud-native and self-hosted environments.
 
 I've worked **remotely as a DevOps & SRE Engineer for a fintech company**, where reliability and security aren't optional — every deployment, pipeline, and access policy had to hold up to compliance and uptime expectations. Alongside that, I've supported **eCommerce platforms** through scaling and release automation, and more recently I've been deploying **AI agents and LLM-based workflows** into production infrastructure — treating "AI ops" with the same rigor as any other critical service.
+
+Currently **available for freelance and remote contract work** — happy to jump into Kubernetes, cloud infra, CI/CD, or DevSecOps engagements.
 
 - ⚙️ Deep hands-on experience with **Kubernetes** — autoscaling (HPA/VPA, custom scalers), Helm, multi-cluster setups, rolling/blue-green/canary deployments
 - 🏗️ Infrastructure as Code done properly — modular, reusable, version-controlled (Terraform, Ansible)
@@ -59,41 +66,41 @@ I've worked **remotely as a DevOps & SRE Engineer for a fintech company**, where
 
 ## 🛠️ Tech Stack
 
-**Containers & Orchestration**
-<img height="40" src="https://cdn.simpleicons.org/docker/2496ED?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/kubernetes/326CE5?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/helm/0F1689?viewbox=auto" />
+### Containers & Orchestration
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 
-**Virtualization**
-<img height="40" src="https://cdn.simpleicons.org/proxmox/E57000?viewbox=auto" />
+### Virtualization
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
-**CI/CD**
-<img height="40" src="https://cdn.simpleicons.org/jenkins/D24939?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/githubactions/2088FF?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/gitlab/FC6D26?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/teamcity/000000?viewbox=auto" />
+### CI/CD
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![TeamCity](https://img.shields.io/badge/TeamCity-000000?style=for-the-badge)
 
-**Cloud Platforms**
-<img height="40" src="https://cdn.simpleicons.org/amazonaws/FF9900?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/microsoftazure/0078D4?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/googlecloud/4285F4?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/oracle/F80000?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/digitalocean/0080FF?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/hetzner/D50C2D?viewbox=auto" />
+### Cloud Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge)
 
-**Infrastructure as Code & Config Management**
-<img height="40" src="https://cdn.simpleicons.org/terraform/7B42BC?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/ansible/EE0000?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/sonatype/1DA2E0?viewbox=auto" />
+### Infrastructure as Code & Config Management
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Nexus](https://img.shields.io/badge/Nexus-1DA2E0?style=for-the-badge&logo=sonatype&logoColor=white)
 
-**Monitoring & Observability**
-<img height="40" src="https://cdn.simpleicons.org/prometheus/E6522C?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/grafana/F46800?viewbox=auto" />
+### Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-**Operating Systems**
-<img height="40" src="https://cdn.simpleicons.org/linux/FCC624?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/windows/0078D6?viewbox=auto" />
-<img height="40" src="https://cdn.simpleicons.org/apple/000000?viewbox=auto" />
+### Operating Systems
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 ---
 
@@ -113,7 +120,7 @@ How I actually build and ship, end to end:
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Own Kubernetes Tools — Built to Solve Real Problems
 
 | Project | Description |
 |---|---|
